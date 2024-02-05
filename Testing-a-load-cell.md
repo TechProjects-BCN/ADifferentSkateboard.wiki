@@ -29,7 +29,7 @@ Please report findings and photos below.
 
 Using the load cell, build the following circuit:
 
-![image](https://github.com/TechProjects-BCN/ADifferentSkateboard/assets/4332426/934530c5-6221-4b79-a3f6-761b78eb2b11)
+![image](https://github.com/TechProjects-BCN/ADifferentSkateboard/assets/4332426/face8786-4e96-40b5-9c8d-edb748f92e4e)
 
 Write code so the Arduino can measure the values at the analog pins and how they change as pressure is applied to the load cell.
 
