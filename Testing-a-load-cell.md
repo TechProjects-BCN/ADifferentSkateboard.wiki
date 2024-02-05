@@ -32,7 +32,11 @@ Using the load cell, build the following circuit:
 ![image](https://github.com/TechProjects-BCN/ADifferentSkateboard/assets/4332426/934530c5-6221-4b79-a3f6-761b78eb2b11)
 
 Write code so the Arduino can measure the values at the analog pins and how they change as pressure is applied to the load cell.
-If this does not produce good results then we will need to add a load cell amplifier to the circuit.
+
+If this does not produce good results then we will need to add an HX711 load cell amplifier to the circuit and read the pressure data in digital format.
+
+![image](https://github.com/TechProjects-BCN/ADifferentSkateboard/assets/4332426/f32e1320-cbbd-4a4b-ab8e-f26812c96b1a)
+
 
 
 
